@@ -39,11 +39,13 @@ The BIG IoT-IoT Suite-Integration will only work with a Bosch IoT Permissions Ac
 For the BCX 2018 we have one shared Permissions User you can use for Demo purposes. In other scenarios you would have your own Tenant and User management and would log in with one of those Users.
 
 The **credentials** for the demo account are:
-> username: bcx18	
-> password: bcx18!Open2
-> Permissions User id: 2fe06c6b-889d-460a-ae16-3a71bdaf6d09
-> Permissions Tenant Name: 87BF11FF7172AF7C6A086B5
-> Permissions Tenant Id: 7df37dd0-5257-11e5-9773-f2e5621a9365
+```
+username: bcx18	
+password: bcx18!Open2
+Permissions User id: 2fe06c6b-889d-460a-ae16-3a71bdaf6d09
+Permissions Tenant Name: 87BF11FF7172AF7C6A086B5
+Permissions Tenant Id: 7df37dd0-5257-11e5-9773-f2e5621a9365
+```
 
 ### Register a Thing in Things
 For the registering process we have an extensive Guide here. Just follow the instructions and be sure to add the Permissions Policy to the Thing (as described in Step 2).
