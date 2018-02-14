@@ -102,11 +102,17 @@ CompletableFuture<List<SubscribableOfferingDescription>> listFuture = consumer.d
 listFuture.thenApply(SubscribableOfferingDescription::showOfferingDescriptions);
 List<SubscribableOfferingDescription> list = listFuture.get();
 
-// Select Offering that has been offered by a local provider instance - if you want a specific offering, you need to filter the list
+/* Select Offering that has been offered by a local provider instance - 
+if you want a specific offering, you need to filter the list */
 SubscribableOfferingDescription selectedOfferingDescription = list.get(0);
 Offering offering = selectedOfferingDescription.subscribeBlocking();
 AccessParameters parameters = new AccessParameters();
-//to access the offering of the BigIot-Bosch IoT Suite Integration you have to add the ThingID of the Offering as parameter to the request. The ThingID is always the offeringDescriptions name.
+/* To access the offering of the BigIot-Bosch IoT Suite Integration you have to add the
+ThingID of the Offering as parameter to the request. The ThingID is always the offeringDescriptions name. */
 parameters.addRdfTypeValue("schema:id", selectedOfferingDescription.getName());
 AccessResponse response = offering.accessOneTime(parameters).get();
+
+/* The responseBody is a String with the Features of the Thing. Format is usual Things Syntax, for [example](https://things.apps.bosch-iot-cloud.com/dokuwiki/doku.php?id=005_dev_guide:003_basic_concepts:01_things_and_features).
+But it only include the Features - no Attributes, ThingId or PolicyId will be returned */
+String responseBody = response.getBody();
 ```
