@@ -1,7 +1,7 @@
 To publish device data that is stored inside Things to the internal BIG IoT marketplace, a integration was developed. You can now easily publish your Things to the internal BIG IoT marketplace in a few clicks! Other solutions might use the published data and in future versions pay for it. This guide will give you step-by-step instructions to use the BIG IoT-IoT Suite-Integration.
 
 # What is Bosch internal BigIoT marketplace about?
-BIG-IoT is a EU funded project that aims to provide a marketplace for IoT solutions and APIs. The Bosch group tries to setup their internal marketplace to enable easy matching between consumer and producer of IoT data within the company. 
+[BIG-IoT is a EU funded project](http://big-iot.eu/) that aims to provide a marketplace for IoT solutions and APIs. The Bosch group tries to setup their internal marketplace to enable easy matching between consumer and producer of IoT data within the company. 
 
 ## Integrate
 … with the BIG IoT Ecosystem by implementing its standards-based BIG IoT API.
@@ -37,6 +37,13 @@ Create Permissions Account
 The BIG IoT-IoT Suite-Integration will only work with a Bosch IoT Permissions Account, any other authentication mechanism like Google or Bosch ID is not yet supported. 
 
 For the BCX 2018 we have one shared Permissions User you can use for Demo purposes. In other scenarios you would have your own Tenant and User management and would log in with one of those Users.
+
+The **credentials** for the demo account are:
+> username: bcx18	
+> password: bcx18!Open2
+> Permissions User id: 2fe06c6b-889d-460a-ae16-3a71bdaf6d09
+> Permissions Tenant Name: 87BF11FF7172AF7C6A086B5
+> Permissions Tenant Id: 7df37dd0-5257-11e5-9773-f2e5621a9365
 
 ### Register a Thing in Things
 For the registering process we have an extensive Guide here. Just follow the instructions and be sure to add the Permissions Policy to the Thing (as described in Step 2).
