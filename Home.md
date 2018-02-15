@@ -31,10 +31,10 @@ The permissions service is integrated with the Things service and is providing t
 
 ***
 
-# Internal Bosch BigIoT to Bosch IoT Suite integration
+# Internal BigIoT to Bosch IoT Suite integration
 ## Prerequisites
-Create Permissions Account
-The BIG IoT-IoT Suite-Integration will only work with a Bosch IoT Permissions Account, any other authentication mechanism like Google or Bosch ID is not yet supported. 
+### Create Permissions Account
+The BIG IoT-IoT Suite-Integration will only work with a Bosch IoT Permissions Account that has **read access for features and read and write access for policies**, any other authentication mechanism like Google or Bosch ID is not yet supported. 
 
 For the BCX 2018 we have one shared Permissions User you can use for Demo purposes. In other scenarios you would have your own Tenant and User management and would log in with one of those Users.
 
@@ -47,11 +47,20 @@ Permissions Tenant Name: 87BF11FF7172AF7C6A086B5
 Permissions Tenant Id: 7df37dd0-5257-11e5-9773-f2e5621a9365
 ```
 
+> :information_source: In the official guide, the default Permissions Account will have a read-only to any registered Thing.
+> This is not sufficient for the BigIoT to Bosch IoT Suite integration! You have to give the Permissions Account at least read for Features and read and write access for Policies!
+> Otherwise you will not be able to Publish your Things to the BigIoT marketplace with this solution.
+
+
 ### Register a Thing in Things
 For the registering process we have an extensive Guide here. Just follow the instructions and be sure to add the Permissions Policy to the Thing (as described in Step 2).
 
 ### Permissions Account needs access to Thing
 The Permissions Account needs to have the right to access the Thing you want to publish on the BigIoT marketplace. When you followed the above guide correctly, this will be the case already.
+
+> :information_source: In the official guide, the default Permissions Account will have a read-only to any registered Thing.
+> This is not sufficient for the BigIoT to Bosch IoT Suite integration! You have to give the Permissions Account at least read for Features and read and write access for Policies!
+> Otherwise you will not be able to Publish your Things to the BigIoT marketplace with this solution.
 
 ## Use the BIG IoT-IoT Suite-Integration
 
