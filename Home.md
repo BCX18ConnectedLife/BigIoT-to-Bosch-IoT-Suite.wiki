@@ -59,7 +59,7 @@ For the registering process we have an extensive Guide [here](https://preview.bo
 Then, create two new policies to allow participants (and the BigIoT to Bosch IoT Suite integration) to view the devices. We have another guide to help you with the policies in the Developer console [here](https://preview.bosch-iot-suite.com/tutorials/dx_thing_policy_management/):
 
 * Policy for Bosch account S-1-5-21-1937855695-3964793637-879644401-163854 (bcx18participant@gmail.com) (only read permissions)
-* Policy for Permissions account 2fe06c6b-889d-460a-ae16-3a71bdaf6d09 (bcx18) (give all read permissions *** and write for policies**)
+* Policy for Permissions account 2fe06c6b-889d-460a-ae16-3a71bdaf6d09 (bcx18) (give all read permissions **and write for policies**)
 
 ### Permissions Account needs access to Thing
 The Permissions Account needs to have the right to access the Thing you want to publish on the BigIoT marketplace. When you followed the above guide correctly, this will be the case already.
