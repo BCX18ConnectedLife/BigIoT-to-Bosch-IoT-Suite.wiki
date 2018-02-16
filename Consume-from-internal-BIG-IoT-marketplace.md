@@ -1,6 +1,6 @@
 The BIG IoT-IoT Suite-Integration registered an offering on the BIG IoT marketplace that is ready to be consumed by anyone who wants to use the data. In the architectural picture (see below), the BIG IoT-IoT Suite-Integration acts as a provider, while anyone who wants to consume the data is refered to as the consumer.
 
-The BIG IoT project provides some documentation and an example to consume data from BIG IoT offerings here.
+The BIG IoT project provides some [documentation](https://big-iot.github.io/consumerPerspective/) and an example to consume data from BIG IoT offerings here.
 
 ![](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/blob/master/bigiot-architecture_bigiot-iotsuite-integration.png)
 
