@@ -1,4 +1,5 @@
 ## Use the BIG IoT-IoT Suite-Integration
+Before you use the BIG IoT-IoT Suite-Integration, please make sure to have fulfilled all [prerequisites](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/wiki/Prerequisites).
 
 ### Login with your Permissions Account and Tenant
 ![](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/blob/master/login_bigiot-iotsuite-integration.png)
