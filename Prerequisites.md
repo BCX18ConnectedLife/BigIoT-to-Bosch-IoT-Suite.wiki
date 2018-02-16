@@ -6,7 +6,7 @@ For the BCX 2018 we have one shared Permissions User you can use for Demo purpos
 
 The **credentials** for the demo account are:
 ```
-username: bcx18	
+username: bcx18
 password: bcx18!Open2
 Permissions User id: 2fe06c6b-889d-460a-ae16-3a71bdaf6d09
 Permissions Tenant Name: 87BF11FF7172AF7C6A086B5
