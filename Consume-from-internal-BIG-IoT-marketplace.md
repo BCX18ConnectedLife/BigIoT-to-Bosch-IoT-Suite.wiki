@@ -1,4 +1,4 @@
-The BIG IoT-IoT Suite-Integration registered an offering on the BIG IoT marketplace that is ready to be consumed by anyone who wants to use the data. In the architectural picture (see below), the BIG IoT-IoT Suite-Integration acts as a provider, while anyone who wants to consume the data is refered to as the consumer.
+The Bosch IoT Suite - BIG IoT - Integration registered an offering on the BIG IoT marketplace that is ready to be consumed by anyone who wants to use the data. In the architectural picture (see below), the BIG IoT-IoT Suite-Integration acts as a provider, while anyone who wants to consume the data is refered to as the consumer.
 
 The BIG IoT project provides some documentation [here](https://big-iot.github.io/consumerPerspective/), [here](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/wiki/Consume-from-internal-BIG-IoT-marketplace) and [here](https://github.com/BCX18ConnectedLife/big-iot/blob/master/StartUp-Guide-Consumer.md) with examples to consume data from BIG IoT offerings. The overall documentation of the Big IoT project for developers can be accessed [here](https://github.com/BCX18ConnectedLife/big-iot/blob/master/README.md).
 
@@ -27,7 +27,7 @@ if you want a specific offering, you need to filter the list */
 SubscribableOfferingDescription selectedOfferingDescription = list.get(0);
 Offering offering = selectedOfferingDescription.subscribeBlocking();
 AccessParameters parameters = new AccessParameters();
-/* To access the offering of the BigIot-Bosch IoT Suite Integration you have to add the
+/* To access the offering of the Bosch IoT Suite - BIG IoT - Integration you have to add the
 ThingID of the Offering as parameter to the request. The ThingID is always the offeringDescriptions name. */
 parameters.addRdfTypeValue("schema:id", selectedOfferingDescription.getName());
 AccessResponse response = offering.accessOneTime(parameters).get();
