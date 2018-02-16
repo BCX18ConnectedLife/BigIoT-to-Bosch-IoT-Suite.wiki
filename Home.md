@@ -6,7 +6,7 @@ This guide will give you step-by-step instructions on how to use the _Bosch-IoT-
 
 ***
 
-# Wiki content
+## Wiki content
 1. Some [**Background**](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/wiki/Background) about the project
 2. Make sure to fulfill the [**Prerequisites**](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/wiki/Prerequisites)
 3. See the [**Guide**](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/wiki/Guide) to use the _Bosch-IoT-Things / BIG-IoT_ integration
