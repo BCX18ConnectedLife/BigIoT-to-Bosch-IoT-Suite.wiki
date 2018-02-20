@@ -6,7 +6,7 @@ The webpage can be found under the URL [http://posp-demo.bosch-iot-suite.com](ht
 
 ## Login with your Permissions Account and Tenant
 ![](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/blob/master/login_bigiot-iotsuite-integration.png)
-When you were using the [XDKCloudApp](https://xdkcloudapp.apps.de1.bosch-iot-cloud.com/#/) before you can use the predefined tenant. If you have your own Tenant, replace this value by your Tenant name or your Tenant ID (both works).
+Use the BCX demo account with the credentials from the [prerequisites](https://github.com/BCX18ConnectedLife/BigIoT-to-Bosch-IoT-Suite/wiki/Prerequisites) page. If you have your own Tenant, replace this value by your Tenant name or your Tenant ID (both works).
 
 Username and password should be from the User that has the access rights to the Thing you want to publish.
 
