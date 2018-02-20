@@ -8,6 +8,8 @@ The BIG IoT project provides some documentation [here](https://big-iot.github.io
 Below is a small example including a query to search for Offerings in the BigIoT marketplace and consume it. Note that you can not search for a specific offering, instead you need to query the offerings based on criteria like location, category or pricing. If you want to consume a specific offering (like your own for testing purposes), you need to additionally filter the queried results.
 
 ```java
+// you receive your Consumer ID after registration. follow the guidelines of the BIG IoT project.
+// the Marketplace URL can be set to https://market.internal-big-iot.org
 Consumer consumer = new Consumer(CONSUMER_ID, MARKETPLACE_URL);
 
 OfferingQuery query = OfferingQuery.create(LOCAL_ID)
