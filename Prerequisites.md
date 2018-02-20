@@ -21,7 +21,7 @@ Permissions Tenant Id: 7df37dd0-5257-11e5-9773-f2e5621a9365
 
 ## Register a Thing in Things
 For the registering process we have an extensive Guide [here](https://preview.bosch-iot-suite.com/tutorials/dx_register_device/) using the Developer console. Just follow the instructions to create the Thing.
-The **Bosch ID** demo account to log into the developer console has the credentials (don't get confused with permissions account and Bosch ID - they are not the same!): 
+You can register a new Bosch ID to log into the Developer console, or you can use the **Bosch ID** demo account to log into the developer console, which has the credentials (don't get confused with permissions account and Bosch ID - they are not the same!): 
 
 ```
 email: bcx18participant@gmail.com
