@@ -4,7 +4,7 @@ The Bosch IoT Suite - BIG IoT - Integration will only work with a Bosch IoT Perm
 
 For the BCX 2018 we have one shared Permissions User you can use for Demo purposes. In other scenarios you would have your own Tenant and User management and would log in with one of those Users.
 
-The **credentials** for the demo account are:
+The **credentials** for the **permissions** demo account are:
 ```
 username: bcx18
 password: bcx18!Open2
@@ -20,7 +20,13 @@ Permissions Tenant Id: 7df37dd0-5257-11e5-9773-f2e5621a9365
 
 
 ## Register a Thing in Things
-For the registering process we have an extensive Guide [here](https://preview.bosch-iot-suite.com/tutorials/dx_register_device/) using the Developer console. Just follow the instructions to create the Thing. 
+For the registering process we have an extensive Guide [here](https://preview.bosch-iot-suite.com/tutorials/dx_register_device/) using the Developer console. Just follow the instructions to create the Thing.
+The **Bosch ID** demo account to log into the developer console has the credentials (don't get confused with permissions account and Bosch ID - they are not the same!): 
+
+```
+email: bcx18participant@gmail.com
+password: bcx18!Open2
+```
 
 Then, create two new policies to allow participants (and the Bosch IoT Suite - BIG IoT - Integration) to view the devices. We have another guide to help you with the policies in the Developer console [here](https://preview.bosch-iot-suite.com/tutorials/dx_thing_policy_management/):
 
